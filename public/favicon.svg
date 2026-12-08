@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>g{stroke:#3a3a3a;fill:#3a3a3a}@media (prefers-color-scheme:dark){g{stroke:#eee;fill:#eee}}</style>
+  <g stroke-width="1.4" stroke-linecap="round">
+    <path d="M16 13.5C15.6 20 16.4 25 17.5 31" fill="none"/>
+    <path d="M16 12H25M16 12L23.79 16.5M16 12L8.21 16.5M16 12H7M16 12L8.21 7.5M16 12L11.5 4.21M16 12V3M16 12L20.5 4.21M16 12L23.79 7.5" fill="none"/>
+    <circle cx="16" cy="12" r="1.6" stroke="none"/>
+    <g stroke="none"><circle cx="25" cy="12" r="1.1"/><circle cx="23.79" cy="16.5" r="1.1"/><circle cx="8.21" cy="16.5" r="1.1"/><circle cx="7" cy="12" r="1.1"/><circle cx="8.21" cy="7.5" r="1.1"/><circle cx="11.5" cy="4.21" r="1.1"/><circle cx="16" cy="3" r="1.1"/><circle cx="20.5" cy="4.21" r="1.1"/><circle cx="23.79" cy="7.5" r="1.1"/></g>
+  </g>
+</svg>
